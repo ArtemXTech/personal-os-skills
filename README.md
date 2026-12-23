@@ -2,8 +2,6 @@
 
 Claude Code skills for Obsidian workflows.
 
-> 📚 **Take control over your life. Claude Code x Obsidian Lab, 4 weeks live, starts Nov 10:** [lab.artemzhutov.com](https://lab.artemzhutov.com/)
-
 ## Installation
 
 1. Add marketplace (run in Claude Code):
